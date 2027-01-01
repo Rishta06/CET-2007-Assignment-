@@ -1,0 +1,14 @@
+[
+  {
+    "DeviceId": "DEV001",
+    "Value": 24.5,
+    "Unit": "C",
+    "Timestamp": "2027-01-01T15:21:28.956568+05:45"
+  },
+  {
+    "DeviceId": "DEV003",
+    "Value": 1,
+    "Unit": "motion",
+    "Timestamp": "2027-01-01T15:21:28.956703+05:45"
+  }
+]
